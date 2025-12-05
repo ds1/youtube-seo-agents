@@ -1,0 +1,43 @@
+{
+  "name": "YouTube SEO Optimization Chain",
+  "version": "1.0.0",
+  "description": "Complete YouTube metadata optimization workflow",
+  "steps": [
+    {
+      "agent": "yt-keyword-brainstormer",
+      "tool": "brainstormKeywords",
+      "input": "youtube/concept/v1",
+      "output": "youtube/keywords/v1"
+    },
+    {
+      "agent": "yt-keyword-analyzer",
+      "tool": "analyzeKeywords",
+      "input": "youtube/keywords/v1",
+      "output": "youtube/keywords-analyzed/v1"
+    },
+    {
+      "agent": "yt-title-generator",
+      "tool": "generateTitles",
+      "input": "youtube/keywords-analyzed/v1",
+      "output": "youtube/title/v1"
+    },
+    {
+      "agent": "yt-description-writer",
+      "tool": "writeDescription",
+      "input": "youtube/title/v1",
+      "output": "youtube/description/v1"
+    },
+    {
+      "agent": "yt-tag-generator",
+      "tool": "generateTags",
+      "input": "youtube/keywords-analyzed/v1",
+      "output": "youtube/tags/v1"
+    },
+    {
+      "agent": "yt-metadata-validator",
+      "tool": "validateMetadata",
+      "input": "youtube/metadata-complete/v1",
+      "output": "youtube/validation-result/v1"
+    }
+  ]
+}

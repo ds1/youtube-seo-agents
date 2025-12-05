@@ -1,0 +1,32 @@
+{
+  "name": "youtube-seo-chain",
+  "version": "1.0.0",
+  "description": "YouTube SEO optimization chain using MCP agents",
+  "main": "index.js",
+  "scripts": {
+    "setup": "node setup-youtube-seo-chain.js",
+    "test": "node testing/test-full-chain.js",
+    "test:e2e": "node testing/test-orchestrator-e2e.js",
+    "deploy:prepare": "node scripts/prepare-replit-deploy.js",
+    "register": "node scripts/register-agents.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "ethers": "^6.16.0",
+    "uuid": "^9.0.1",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "eslint": "^8.50.0",
+    "jest": "^29.7.0"
+  },
+  "keywords": [
+    "youtube",
+    "seo",
+    "mcp",
+    "agents",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "concepts": [
+    {
+      "concept": "Building a Discord Bot",
+      "targetAudience": "beginner programmers",
+      "contentStyle": "tutorial"
+    },
+    {
+      "concept": "Machine Learning Basics",
+      "targetAudience": "students",
+      "contentStyle": "educational"
+    }
+  ]
+}

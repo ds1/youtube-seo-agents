@@ -1,0 +1,57 @@
+{
+  "name": "YouTube SEO Chain",
+  "version": "1.0.0",
+  "agents": [
+    {
+      "name": "yt-keyword-brainstormer",
+      "directory": "yt-keyword-brainstormer",
+      "description": "Generates keyword ideas for YouTube videos"
+    },
+    {
+      "name": "yt-keyword-analyzer",
+      "directory": "yt-keyword-analyzer",
+      "description": "Analyzes keywords for competition and opportunity"
+    },
+    {
+      "name": "yt-title-generator",
+      "directory": "yt-title-generator",
+      "description": "Creates SEO-optimized video titles"
+    },
+    {
+      "name": "yt-description-writer",
+      "directory": "yt-description-writer",
+      "description": "Writes comprehensive video descriptions"
+    },
+    {
+      "name": "yt-tag-generator",
+      "directory": "yt-tag-generator",
+      "description": "Generates optimized video tags"
+    },
+    {
+      "name": "yt-hashtag-creator",
+      "directory": "yt-hashtag-creator",
+      "description": "Creates trending hashtags"
+    },
+    {
+      "name": "yt-script-optimizer",
+      "directory": "yt-script-optimizer",
+      "description": "Optimizes video scripts for SEO"
+    },
+    {
+      "name": "yt-metadata-validator",
+      "directory": "yt-metadata-validator",
+      "description": "Validates metadata against best practices"
+    },
+    {
+      "name": "yt-refinement-agent",
+      "directory": "yt-refinement-agent",
+      "description": "Refines and improves metadata"
+    },
+    {
+      "name": "yt-orchestrator",
+      "directory": "yt-orchestrator",
+      "description": "Coordinates the entire optimization workflow"
+    }
+  ],
+  "deployedAt": "2025-12-04T22:09:33.881Z"
+}
